@@ -1,0 +1,7 @@
+com/example/eventticketing/repository/TicketRepository.class
+com/example/eventticketing/model/Event.class
+com/example/eventticketing/resource/EventResource$BookingRequest.class
+com/example/eventticketing/repository/EventRepository.class
+com/example/eventticketing/resource/TicketResource.class
+com/example/eventticketing/model/Ticket.class
+com/example/eventticketing/resource/EventResource.class
